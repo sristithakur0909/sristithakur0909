@@ -39,7 +39,11 @@ A Machine Learning application that predicts diabetes using Logistic Regression 
 ### 3. House Price Prediction
 A regression based Machine Learning project that predicts house prices using housing data.
 
-**Technologies:** Python, Pandas, NumPy, Scikit learn
+### 4. Retinal Image Classification
+
+A deep learning project that classifies retinal fundus images into five diabetic retinopathy stages using image preprocessing, a custom CNN, and MobileNetV2 transfer learning.
+
+**Technologies:** Python, TensorFlow, Keras, OpenCV, NumPy, Pandas, Matplotlib, Scikit learn
 
 ## Certifications
 
